@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Material de referencia de diseño (queda local, no es código del proyecto).
+# La geometría auditada vive en src/jersey/geometry.ts y public/assets-audited/.
+*.dc.html
+support.js
+assets/
